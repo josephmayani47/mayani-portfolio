@@ -25,10 +25,6 @@ function App() {
      
 
     <Routes>
-        <Route path="/resume" element={<Resume />} />
-    </Routes>
-
-    <Routes>
         <Route path="/" 
         element={
           <>
@@ -43,6 +39,10 @@ function App() {
         } />
     </Routes>
     
+
+     <Routes>
+        <Route path="/resume" element={<Resume />} />
+    </Routes>
      
 
       
