@@ -41,7 +41,7 @@ function App() {
     
 
      <Routes>
-        <Route path="/resume" element={<Resume />} />
+        <Route path="/resume" element={<Skills />} />
     </Routes>
      
 
