@@ -37,12 +37,14 @@ function App() {
             <Contacts />
           </>
         } />
+
+        <Route path="/resume" element={<Resume />} />
+
     </Routes>
     
 
-     <Routes>
-        <Route path="/resume" element={<Skills />} />
-    </Routes>
+     
+    
      
 
       
