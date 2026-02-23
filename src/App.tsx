@@ -16,6 +16,7 @@ import Skills from './components/contents/Skills';
 import ToolSet from './components/contents/ToolSet';
 import Resume from './components/contents/Resume';
 import {  Routes, Route } from "react-router-dom";
+import { SpeedInsights } from '@vercel/speed-insights/react';
 
 
 
@@ -42,6 +43,7 @@ function App() {
 
     </Routes>
     
+    <SpeedInsights />
 
      
     
