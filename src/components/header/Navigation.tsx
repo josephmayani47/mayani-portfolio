@@ -46,34 +46,36 @@
     
     <div className="hero-section">
       <div className="banner">
+        <div className="hero-glow"></div>
+        <div className="hero-ring"></div>
         <div className="slider" style={{"--quantity": 8} as React.CSSProperties}>
-          <div className="item" style={{"--position": 1} as React.CSSProperties}><img src="images/AI.jpeg" alt="" /></div>
-          <div className="item" style={{"--position": 2} as React.CSSProperties}><img src="images/AI2.jpeg" alt="" /></div>
-          <div className="item" style={{"--position": 3} as React.CSSProperties}><img src="images/android.jpeg" alt="" /></div>
-          <div className="item" style={{"--position": 4} as React.CSSProperties}><img src="images/css.jpeg" alt="" /></div>
-          <div className="item" style={{"--position": 5} as React.CSSProperties}><img src="images/js.jpeg" alt="" /></div>
-          <div className="item" style={{"--position": 6} as React.CSSProperties}><img src="images/ml.jpeg" alt="" /></div>
-          <div className="item" style={{"--position": 7} as React.CSSProperties}><img src="images/ps.jpeg" alt="" /></div>
-          <div className="item" style={{"--position": 8} as React.CSSProperties}><img src="images/react3.jpeg" alt="" /></div>
+          <div className="item" style={{"--position": 1} as React.CSSProperties}><img src="images/AI.jpeg" alt="AI illustration" /></div>
+          <div className="item" style={{"--position": 2} as React.CSSProperties}><img src="images/AI2.jpeg" alt="AI artwork" /></div>
+          <div className="item" style={{"--position": 3} as React.CSSProperties}><img src="images/android.jpeg" alt="Android concept" /></div>
+          <div className="item" style={{"--position": 4} as React.CSSProperties}><img src="images/css.jpeg" alt="CSS design" /></div>
+          <div className="item" style={{"--position": 5} as React.CSSProperties}><img src="images/js.jpeg" alt="JavaScript" /></div>
+          <div className="item" style={{"--position": 6} as React.CSSProperties}><img src="images/ml.jpeg" alt="Machine learning" /></div>
+          <div className="item" style={{"--position": 7} as React.CSSProperties}><img src="images/ps.jpeg" alt="Photoshop" /></div>
+          <div className="item" style={{"--position": 8} as React.CSSProperties}><img src="images/react3.jpeg" alt="React" /></div>
         </div>
         
         <div className="mane">
           <div className="cv">
-            <a href='https://github.com/josephmayani47' target="_blank" rel="noopener noreferrer">
-                  {icon(faGithub) && <FontAwesomeIcon icon={icon(faGithub)} style={{color:"black"}} />}
+            <a href="https://github.com/josephmayani47" target="_blank" rel="noopener noreferrer" className="icon-link" aria-label="Open GitHub profile">
+              {icon(faGithub) && <FontAwesomeIcon icon={icon(faGithub)} />}
             </a>
-            <p><Link to="/resume">Resume</Link></p>
+            <Link to="/resume" className="resume-link">Resume</Link>
           </div>
-          <div className="icon"><p>download</p></div>
         </div>
         <div className="name">
           <div className="title"><p>PORTFOLIO</p></div>
-          <div className="sub-title">Get in touch and let's do work together, Impossible is nothing</div>
+          <div className="sub-title">Crafting thoughtful digital experiences with code, design, and purpose.</div>
+          <div className="hero-actions">
+            <a href="#projects" className="hero-btn primary">View Projects</a>
+            <a href="#contacts" className="hero-btn secondary">Let’s Connect</a>
+          </div>
         </div>
-        
       </div>
-
-      
     </div>
     </div>
   )

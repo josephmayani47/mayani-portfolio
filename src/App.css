@@ -1,64 +1,100 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Poppins:wght@500;600;700&display=swap');
+
 *{
     box-sizing: border-box;
     margin: 0;
     padding: 0;
     text-decoration: none;
     color: inherit;
-    font-family: Arial, sans-serif;
+    font-family: 'Inter', 'Segoe UI', Arial, sans-serif;
     transition: all 0.3s ease;  
 }
 
+:root {
+    --bg: #f7f3eb;
+    --surface: rgba(255, 255, 255, 0.8);
+    --surface-strong: #ffffff;
+    --text: #111827;
+    --muted: #6b7280;
+    --accent: #b45309;
+    --border: rgba(17, 24, 39, 0.12);
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
 body {
-    background-color: #f5f2f2ea;
-    color: #ffffff;
-    font-family: Arial, sans-serif;
+    background:
+        radial-gradient(circle at top left, rgba(180, 83, 9, 0.12), transparent 24%),
+        linear-gradient(135deg, #f7f3eb 0%, #efe7dc 100%);
+    color: var(--text);
+    font-family: 'Inter', 'Segoe UI', Arial, sans-serif;
     margin: 0;
     padding: 0;
 }
 
+#root {
+    min-height: 100vh;
+}
+
+h1, h2, h3 {
+    font-family: 'Poppins', 'Segoe UI', sans-serif;
+}
 
 h1 {
     font-size: 60px;
-    color: rgb(0, 0, 0) ;
+    color: var(--text);
     margin-bottom: 10px;
 }
 
 h2 {
     font-size: 30px;
-    color: #000000;
+    color: var(--text);
     margin-bottom: 20px;
 }
 
 h3 {
     font-size: 25px;
-    color: #000000;
+    color: var(--text);
     margin-bottom: 20px;
 }
 
-
-
-
-
-
 .st{
     display: flex;
-    color: #000000;
-    margin-top: 50px;
+    color: var(--text);
+    margin: 70px 0 28px;
     align-items: center;
     justify-content: center;
 }
 
 .st p{
-    font-size: 30px;
-    font-family: 'Playwrite AT', sans-serif;
-    color: rgb(0, 0, 0) ;
+    font-size: clamp(1.6rem, 3vw, 2.25rem);
+    font-family: 'Poppins', sans-serif;
+    color: var(--text);
+    letter-spacing: 0.22em;
+    position: relative;
+    padding-bottom: 8px;
 }
 
+.st p::after {
+    content: '';
+    position: absolute;
+    left: 50%;
+    bottom: 0;
+    transform: translateX(-50%);
+    width: 72px;
+    height: 3px;
+    border-radius: 999px;
+    background: linear-gradient(90deg, #d97706, #111827);
+}
 
 span {
-    color: #000000;
+    color: var(--accent);
 }
 
-
-
+::selection {
+    background: rgba(180, 83, 9, 0.24);
+    color: var(--text);
+}
 

@@ -46,37 +46,41 @@ const Projects = () => {
   const scrollRef = useRef<HTMLDivElement>(null);
 
   const scroll = (direction: "left" | "right"): void => {
-    if(!scrollRef.current) return;
+    if (!scrollRef.current) return;
 
     const container = scrollRef.current;
-    const scrollAmount = container.clientWidth;
+    const card = container.querySelector<HTMLElement>('.project-item');
+    const scrollAmount = card ? card.getBoundingClientRect().width + 20 : container.clientWidth;
 
     container.scrollBy({
-        left: direction === "left" ? -scrollAmount : scrollAmount,
-        behavior: "smooth"
+      left: direction === "left" ? -scrollAmount : scrollAmount,
+      behavior: "smooth",
     });
+  };
 
-  }
   return (
-
     <div className="projects" id="projects">
-        <div className="st"><p>PROJECTS</p></div>
+      <div className="st"><p>PROJECTS</p></div>
 
-        <div className="controls">
-            <button onClick={()=>scroll("left")}>.</button>
-            <button onClick={()=>scroll("right")}>.</button>
-        </div>
+      <div className="controls">
+        <button onClick={() => scroll("left")} aria-label="Scroll projects left">
+          ←
+        </button>
+        <button onClick={() => scroll("right")} aria-label="Scroll projects right">
+          →
+        </button>
+      </div>
 
-        <div className="project-list">
-            {projects.map((project, index) => (
-            <div key={index} className="project-item">
-                <h3>{project.title}</h3>
-                <p>{project.description}</p>
-                <img src={project.image} alt={project.title} />
-            </div>
-            ))}
-        </div>
+      <div className="project-list" ref={scrollRef}>
+        {projects.map((project, index) => (
+          <div key={index} className="project-item">
+            <h3>{project.title}</h3>
+            <p>{project.description}</p>
+            <img src={project.image} alt={project.title} />
+          </div>
+        ))}
+      </div>
     </div>
-  )
-}
+  );
+};
 export default Projects;

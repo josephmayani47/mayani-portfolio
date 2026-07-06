@@ -1,85 +1,73 @@
 @import url('https://fonts.googleapis.com/css2?family=Playwrite+AT:ital,wght@0,100..400;1,100..400&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap');
 
 .wrap{
-    background-image: url(/public/textbg.jpg);
+    background: linear-gradient(145deg, rgba(255,255,255,0.7), rgba(245,242,235,0.78));
+    padding: 24px 20px 60px;
 }
 
 .contain{
-   display: flex;
-   justify-content: center;
-   align-items: center;
-   margin-left: 10%;
-   width: 80%;
+   display: grid;
+   grid-template-columns: repeat(2, minmax(0, 1fr));
+   gap: 24px;
+   max-width: 1200px;
+   margin: 0 auto;
 }
 
 .column{
-    width:50%;
-    margin: 10px;
-    padding: 10px;
-    height: 700px;
-    float: left;
+    width: 100%;
+    margin: 0;
+    padding: 0;
+    height: auto;
+    float: none;
     display: flex;
+    flex-direction: column;
+    gap: 16px;
 }
 
-#right{
-    display: flex;
-    flex-direction: column; 
-}
-
-#right h1{
-    font-weight: bold;
-    font-size: medium;
-    color: rgb(255, 68, 0);
-}
-
-#right h2{
-    font-weight: bold;
-    font-size: large;
-}
-
-#right p{
-    font-family:'Roboto', monospace ;
-    color: rgb(64, 62, 62);
-    font-size: small;
-}
-
+#right,
 #left{
     display: flex;
     flex-direction: column;
+    gap: 16px;
 }
 
+#right h1,
 #left h1{
-    font-weight: bold;
-    font-size: medium;
-    color: rgb(255, 68, 0);
+    font-weight: 700;
+    font-size: 0.95rem;
+    color: #b45309;
+    letter-spacing: 0.2em;
+    text-transform: uppercase;
+    margin-bottom: 6px;
 }
 
+#right h2,
 #left h2{
-    font-weight: bold;
-    font-size: large;
+    font-weight: 700;
+    font-size: 1.2rem;
+    color: #111827;
+    margin-bottom: 8px;
 }
+
+#right p,
 #left p{
     font-family:'Roboto', monospace ;
-    color: rgb(64, 62, 62);
-    font-size: small;
+    color: #4b5563;
+    font-size: 0.95rem;
+    line-height: 1.7;
 }
 
-.first{
-    background-color: rgba(110, 109, 109, 0.114);
-    height: 350px;
-    margin-bottom: 10px;
-    padding: 5px;
-}
-
+.first,
 .second{
-    background-color: rgba(153, 151, 149, 0.064);
-    height: 350px;
-    padding: 5px;
+    background: rgba(255, 255, 255, 0.84);
+    border: 1px solid rgba(17, 24, 39, 0.08);
+    border-radius: 24px;
+    box-shadow: 0 16px 35px rgba(17, 24, 39, 0.08);
+    padding: 24px;
 }
 
-
-
-
-
-
-
+@media (max-width: 768px) {
+    .contain {
+        grid-template-columns: 1fr;
+    }
+}

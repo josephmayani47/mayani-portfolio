@@ -52,3 +52,41 @@ export default tseslint.config({
   },
 })
 ```
+
+## Docker Setup
+
+This project includes Docker configuration for containerized deployment.
+
+### Build and Run with Docker
+
+**Using Docker Compose (recommended):**
+```bash
+docker-compose up --build
+```
+The application will be available at `http://localhost:3000`
+
+**Using Docker directly:**
+```bash
+# Build the image
+docker build -t mayani-portfolio .
+
+# Run the container
+docker run -p 3000:80 mayani-portfolio
+```
+
+### Docker Configuration
+
+- **Dockerfile**: Multi-stage build that compiles the TypeScript/React app and serves it with Nginx
+- **docker-compose.yml**: Orchestrates the container with port mapping and environment settings
+- **nginx.conf**: Nginx configuration with SPA routing and proper cache headers
+
+### Requirements
+
+- Docker and Docker Compose installed
+
+### Notes
+
+- The application runs in production mode inside the container
+- Static assets are cached with appropriate headers
+- Nginx handles SPA routing (all requests redirect to index.html)
+```
