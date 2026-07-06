@@ -15,6 +15,7 @@ import Projects from './components/contents/Projects';
 import Skills from './components/contents/Skills';
 import ToolSet from './components/contents/ToolSet';
 import Resume from './components/contents/Resume';
+import ProjectDetails from './components/contents/ProjectDetails';
 import {  Routes, Route } from "react-router-dom";
 
 
@@ -39,6 +40,7 @@ function App() {
         } />
 
         <Route path="/resume" element={<Resume />} />
+        <Route path="/projects/:slug" element={<ProjectDetails />} />
 
     </Routes>
     

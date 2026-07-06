@@ -35,6 +35,53 @@
     min-height: 320px;
     scroll-snap-align: start;
     transition: transform 0.3s ease, box-shadow 0.3s ease;
+    text-decoration: none;
+}
+
+.project-link {
+    display: inline-flex;
+    flex-direction: column;
+    justify-content: space-between;
+    color: inherit;
+}
+
+.project-link:hover {
+    text-decoration: none;
+}
+
+.project-detail-card {
+    min-height: auto;
+}
+
+.project-details-header {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 16px;
+    justify-content: space-between;
+    align-items: center;
+    width: 100%;
+    margin-bottom: 24px;
+}
+
+.project-details-header p {
+    max-width: 720px;
+    color: #4b5563;
+}
+
+.project-details-list {
+    flex-wrap: wrap;
+}
+
+.project-detail-card {
+    flex: 0 0 min(88%, 320px);
+}
+
+.project-detail-card h3 {
+    margin-bottom: 0.75rem;
+}
+
+.project-detail-card p {
+    color: #4b5563;
 }
 
 .project-list::-webkit-scrollbar {
