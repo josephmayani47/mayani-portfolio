@@ -1,7 +1,7 @@
 @import url('https://fonts.googleapis.com/css2?family=Playwrite+AT:ital,wght@0,100..400;1,100..400&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap');
 
 .wrap{
-    background: linear-gradient(145deg, rgba(255,255,255,0.7), rgba(245,242,235,0.78));
+    background: rgba(255,255,255,0.7);
     padding: 24px 20px 60px;
 }
 

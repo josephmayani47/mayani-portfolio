@@ -2,7 +2,7 @@
 
 .tools-section {
   padding: 84px 20px 96px;
-  background: linear-gradient(135deg, rgba(255,255,255,0.85), rgba(247,243,235,0.95));
+  background: rgba(255,255,255,0.85);
 }
 
 .tools-container {
@@ -97,7 +97,7 @@
   place-items: center;
   margin-bottom: 14px;
   border-radius: 14px;
-  background: linear-gradient(135deg, #111827, #374151);
+  background: #111827;
   color: #fff;
   font-size: 1.1rem;
 }

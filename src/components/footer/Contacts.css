@@ -1,7 +1,7 @@
 @import url('https://fonts.googleapis.com/css2?family=Playwrite+AT:ital,wght@0,100..400;1,100..400&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap');
 .contacts{
     display: flex;
-    background: linear-gradient(135deg, rgba(17,24,39,0.97), rgba(31,41,55,0.95));
+    background: rgba(17,24,39,0.97);
     min-height: auto;
     margin-top: 60px;
     padding: 24px 20px 40px;

@@ -78,6 +78,17 @@ export const projects: Project[] = [
         }
     ];
 
+export const featuredProjects = [
+  {
+    label: 'Most Popular',
+    project: projects.find((project) => project.slug === 'ai-projects') ?? projects[0],
+  },
+  {
+    label: 'Most Recent',
+    project: projects[projects.length - 1] ?? projects[0],
+  },
+];
+
 const Projects = () => {
   const scrollRef = useRef<HTMLDivElement>(null);
 
